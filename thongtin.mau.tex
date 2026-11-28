@@ -1,0 +1,102 @@
+% Thông tin dùng chung cho mọi biểu mẫu. ĐÂY LÀ FILE MẪU, để trống.
+% Cách dùng: chép file này thành thongtin.tex rồi điền vào thongtin.tex
+%   PowerShell:  Copy-Item thongtin.mau.tex thongtin.tex
+% thongtin.tex chứa thông tin cá nhân nên đã nằm trong .gitignore, không bị commit.
+% Chưa có thongtin.tex thì biểu mẫu dùng file mẫu này (in toàn dòng chấm).
+% Để trống {} thì biểu mẫu in dòng chấm như mẫu gốc (in ra rồi viết tay).
+% Điền vào thì mọi biểu mẫu dùng chung giá trị này.
+% Ký tự đặc biệt của LaTeX phải thoát: \% \& \# \_ ; ngắt đoạn trong ô dài dùng \par.
+
+% ---------- học viên ----------
+\newcommand{\HoTen}{}
+\newcommand{\GioiTinh}{}           % Nam / Nữ
+\newcommand{\NgaySinh}{}           % dd/mm/yyyy
+\newcommand{\NoiSinh}{}            % tỉnh/thành
+\newcommand{\MSHV}{}               % mã số học viên
+\newcommand{\Nganh}{}              % vd: Công nghệ thông tin
+\newcommand{\MaNganh}{}            % vd: 8480201
+\newcommand{\Khoa}{}               % khóa đào tạo, vd: 2024\_1
+\newcommand{\NgayNhapHoc}{}        % dd/mm/yyyy
+\newcommand{\TinChi}{}             % tổng số tín chỉ tích lũy
+
+% ---------- ngoại ngữ (phiếu đăng ký bảo vệ) ----------
+\newcommand{\VBTen}{}              % văn bằng/chứng chỉ ngoại ngữ
+\newcommand{\VBNoiCap}{}
+\newcommand{\VBNgayCap}{}
+
+% \motnhdtrue                      % bỏ dấu % đầu dòng nếu chỉ có MỘT người hướng dẫn
+
+% ---------- đề tài ----------
+\newcommand{\SoQD}{}               % số quyết định giao đề tài
+\newcommand{\NgayQD}{}
+\newcommand{\ThangQD}{}
+\newcommand{\NamQD}{}
+\newcommand{\TenDeTai}{}           % tên đề tài tiếng Việt
+\newcommand{\TenDeTaiEN}{}         % tên đề tài tiếng Anh
+\newcommand{\NHDMot}{}             % người hướng dẫn 1: học hàm, học vị, họ tên
+\newcommand{\CoQuanNHDMot}{}
+\newcommand{\NHDHai}{}             % người hướng dẫn 2 (nếu có)
+\newcommand{\CoQuanNHDHai}{}
+
+% ---------- thông tin đề án (BM 11) ----------
+\newcommand{\ThayDoiDeTai}{}
+\newcommand{\GiaHan}{}
+\newcommand{\ThayDoiNHD}{}
+\newcommand{\ThayDoiKhac}{}
+\newcommand{\TomTatKetQua}{}       % tóm tắt kết quả, có thể nhiều đoạn (\par)
+\newcommand{\UngDung}{}            % khả năng ứng dụng
+\newcommand{\HuongTiepTheo}{}      % hướng nghiên cứu tiếp theo
+\newcommand{\CongTrinhLienQuan}{}  % công trình đã công bố liên quan
+
+% ---------- xác nhận chỉnh sửa (BM 13) ----------
+\newcommand{\NgayHoiDong}{}        % vd: 20/03/26
+% Các dòng bảng góp ý: Nội dung góp ý & Nội dung đã chỉnh sửa & Trang \\ \hline
+% Để trống thì in 5 dòng trống có đánh số.
+\newcommand{\BangChinhSua}{}
+
+% ---------- lý lịch khoa học (BM 12) ----------
+\newcommand{\Anh}{}                % đường dẫn ảnh 3x4, vd: anh/the.jpg
+\newcommand{\DanToc}{}
+\newcommand{\QuocTich}{}
+\newcommand{\DonViCongTac}{}
+\newcommand{\DiaChi}{}             % địa chỉ liên lạc
+\newcommand{\HoKhau}{}             % hộ khẩu thường trú
+\newcommand{\DTCoQuan}{}
+\newcommand{\DTNha}{}
+\newcommand{\DTDiDong}{}
+\newcommand{\Email}{}
+\newcommand{\DHHe}{}               % hệ đào tạo đại học, vd: Chính quy
+\newcommand{\DHTu}{}               % tháng/năm
+\newcommand{\DHDen}{}
+\newcommand{\DHNoiHoc}{}
+\newcommand{\DHNganh}{}
+\newcommand{\DHXepLoai}{}
+\newcommand{\DHBaoVe}{}            % ngày và nơi bảo vệ đồ án/khóa luận
+\newcommand{\DHNHD}{}
+\newcommand{\ThSHe}{}              % mục Thạc sĩ: để trống nếu chưa tốt nghiệp
+\newcommand{\ThSTu}{}
+\newcommand{\ThSDen}{}
+\newcommand{\ThSNoiHoc}{}
+\newcommand{\ThSNganh}{}
+\newcommand{\ThSTenLV}{}
+\newcommand{\ThSNHD}{}
+% Dòng bảng: Thời gian & Nơi công tác & Công việc \\ \hline
+\newcommand{\BangCongTac}{}
+% Dòng bảng: TT & Tên đề tài & Năm & Cấp & Trách nhiệm \\ \hline
+\newcommand{\BangDeTai}{}
+% Dòng bảng: Stt & Nhóm tác giả & Tên bài & Tạp chí/kỷ yếu & Tập, số, trang & Năm \\ \hline
+\newcommand{\BangCongBo}{}
+
+% ---------- nhận xét của người hướng dẫn (BM 50) ----------
+\newcommand{\NXThaiDo}{}
+\newcommand{\NXKhaNang}{}          % BM 50
+\newcommand{\NXYNghia}{}           % BM 51
+\newcommand{\NXKetQua}{}           % tóm tắt kết quả (50) / nội dung và kết quả (51)
+\newcommand{\NXUngDung}{}
+\newcommand{\NXKetLuan}{}
+\newcommand{\NXKhac}{}
+
+% ---------- ngày ký ----------
+\newcommand{\NgayKy}{}
+\newcommand{\ThangKy}{}
+\newcommand{\NamKy}{}              % để trống: in "20...."

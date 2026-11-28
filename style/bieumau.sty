@@ -1,0 +1,119 @@
+% bieumau.sty: định dạng chung cho các biểu mẫu Sau đại học (BM_ThS/xx/SĐH)
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{bieumau}[2026/11/13 Bieu mau SDH]
+
+\RequirePackage[a4paper, top=2cm, bottom=1.5cm, left=2.5cm, right=2cm,
+  headheight=14pt, headsep=8pt]{geometry}
+\RequirePackage{fontspec}
+\RequirePackage[vietnamese]{babel}
+\setmainfont{Times New Roman}
+\RequirePackage{etoolbox}
+\RequirePackage{needspace}
+\RequirePackage{array, tabularx, multirow}
+\RequirePackage{enumitem}
+\RequirePackage{amssymb}
+\RequirePackage{fancyhdr}
+\RequirePackage{setspace}
+\RequirePackage[normalem]{ulem}
+\RequirePackage{graphicx}
+
+\setstretch{1.1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\renewcommand{\arraystretch}{1.25}
+\setlist{nosep, leftmargin=*}
+\sloppy
+
+% ---------- mã biểu mẫu ở góc trên phải ----------
+\newcommand{\bm@so}{}
+\newcommand{\mabieumau}[1]{\renewcommand{\bm@so}{#1}}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[R]{\small\itshape BM\_ThS/\bm@so/SĐH}
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[R]{\small\itshape BM\_ThS/\bm@so/SĐH}}
+
+% ---------- đề án hay luận văn ----------
+\newif\ifdean
+\newcommand{\loai}{\ifdean đề án\else luận văn\fi}
+\newcommand{\Loai}{\ifdean Đề án\else Luận văn\fi}
+\newcommand{\LOAI}{\ifdean ĐỀ ÁN\else LUẬN VĂN\fi}
+% chỉ một người hướng dẫn: \motnhdtrue trong thongtin.tex (ẩn các ô người hướng dẫn thứ hai)
+\newif\ifmotnhd
+\newcommand{\tapthe}{\ifmotnhd người hướng dẫn\else tập thể người hướng dẫn\fi}
+
+% ---------- dòng chấm ----------
+% \cham: chấm lấp đầy phần còn lại của dòng
+\newcommand{\cham}{\leavevmode\cleaders\hbox to 0.45em{\hss.\hss}\hskip 0pt plus 1filll\kern0pt}
+% \chamngan{w}: đoạn chấm dài w
+\newcommand{\chamngan}[1]{\hbox to #1{\cleaders\hbox to 0.45em{\hss.\hss}\hfill}}
+% \dongcham: một dòng chấm trọn
+\newcommand{\dongcham}{\par\noindent\cham\par}
+% \nhieudong{n}: n dòng chấm
+\newcommand{\nhieudong}[1]{\foreach@dong{#1}}
+\newcount\bm@i
+\newcommand{\foreach@dong}[1]{\bm@i=0 \loop\ifnum\bm@i<#1 \dongcham\advance\bm@i by 1 \repeat}
+
+% \gt{\Macro}{w}: giá trị nếu có, nếu trống thì đoạn chấm dài w
+\newcommand{\gt}[2]{\ifdefempty{#1}{\chamngan{#2}}{#1}}
+
+% \truong{Nhãn}{\Macro}: "Nhãn: giá trị" hoặc "Nhãn: ....." đến hết dòng
+\newcommand{\truong}[2]{\leavevmode#1:\ \ifdefempty{#2}{\cham}{#2}\par}
+
+% \haitruong{w1}{Nhãn1}{\M1}{Nhãn2}{\M2}: hai ô trên một dòng, ô đầu rộng w1 (phần của \linewidth)
+\newcommand{\haitruong}[5]{\leavevmode
+  \hbox to #1\linewidth{#2:\ \ifdefempty{#3}{\cham}{#3\hfill}}%
+  \hbox to \dimexpr\linewidth-#1\linewidth\relax{\ #4:\ \ifdefempty{#5}{\cham}{#5\hfill}}\par}
+
+% \truongdai{Nhãn}{\Macro}{n}: ô dài, nếu trống thì thêm n dòng chấm
+\newcommand{\truongdai}[3]{\leavevmode#1:\ \ifdefempty{#2}{\cham\nhieudong{#3}}{#2}\par}
+
+% \vanban{\Macro}{n}: đoạn văn tự do thụt lề; trống thì n dòng chấm
+\newcommand{\vanban}[2]{\par\begingroup\leftskip=1.5em
+  \ifdefempty{#1}{\nhieudong{#2}}{\noindent #1\par}\endgroup}
+
+% ---------- tiêu đề ----------
+\newcommand{\quochieu}{%
+  {\centering\bfseries CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\\
+  \uline{Độc lập -- Tự do -- Hạnh phúc}\par}}
+
+\newcommand{\quochieuhaicot}{%
+  \noindent\makebox[\linewidth][c]{%
+  \begin{minipage}[t]{8.2cm}\centering
+    BỘ CÔNG THƯƠNG\\
+    {\bfseries TRƯỜNG ĐẠI HỌC CÔNG THƯƠNG\\ THÀNH PHỐ HỒ CHÍ MINH\\[-8pt]\rule{3cm}{0.5pt}}
+  \end{minipage}\hspace{0.2cm}
+  \begin{minipage}[t]{9.8cm}\centering\bfseries
+    CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\\
+    \uline{Độc lập -- Tự do -- Hạnh phúc}
+  \end{minipage}}\par}
+\newcommand{\tieude}[1]{\par\vspace{18pt}{\centering\fontsize{14}{18}\selectfont\bfseries #1\par}\vspace{6pt}}
+\newcommand{\phude}[1]{{\centering\itshape #1\par}\vspace{6pt}}
+\newcommand{\muc}[1]{\par\vspace{4pt}\noindent{\bfseries #1}\par}
+
+% ---------- ngày ký, chữ ký ----------
+% \ngayky{Nơi}: "Nơi, ngày ... tháng ... năm 20..", lấy \NgayKy \ThangKy \NamKy nếu có
+\newcommand{\dongngay}[1][TP. HCM]{{\itshape\leavevmode #1, ngày \gt{\NgayKy}{2.2em} tháng \gt{\ThangKy}{2.2em} năm \ifdefempty{\NamKy}{20\chamngan{1.6em}}{\NamKy}}}
+\newcommand{\ngayky}[1][TP. HCM]{\par\vspace{4pt}{\raggedleft\dongngay[#1]\par}}
+% Hai cột chữ ký: cột trái 42%, cột phải 58%; mỗi khối căn giữa cột của nó.
+% \kyhaicot[dòng ngày]{khối trái}{khối phải}: dòng ngày (nếu có) căn giữa trên khối phải.
+\newcommand{\kyhaicot}[3][]{\par\noindent
+  \begin{minipage}[t]{0.42\linewidth}\centering\ifx\relax#1\relax\else\mbox{}\\[0.2em]\fi #2\end{minipage}%
+  \begin{minipage}[t]{0.58\linewidth}\centering\ifx\relax#1\relax\else #1\\[0.2em]\fi #3\end{minipage}\par}
+\newlength{\kygap}\setlength{\kygap}{1.9cm}
+\newcommand{\chuky}[2][]{\begin{tabular}[t]{@{}c@{}}\bfseries #2\\ \itshape(ký và ghi rõ họ tên)\\[\kygap] #1\end{tabular}}
+
+% ---------- danh sách ----------
+\newlist{gach}{itemize}{2}
+\setlist[gach,1]{label=--, leftmargin=2em}
+\setlist[gach,2]{label=\raisebox{1pt}{\scalebox{0.6}{$\blacksquare$}}, leftmargin=2em}
+\newlist{so}{enumerate}{1}
+\setlist[so]{label=\arabic*., leftmargin=1.5em}
+
+% bảng có cột tự giãn, căn giữa dọc
+\newcolumntype{C}[1]{>{\centering\arraybackslash}m{#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}m{#1}}
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+\renewcommand{\tabularxcolumn}[1]{m{#1}}   % cột X căn giữa theo chiều dọc như C/L
+\setlength{\extrarowheight}{1pt}
+\newcolumntype{J}{>{\raggedright\arraybackslash}X}

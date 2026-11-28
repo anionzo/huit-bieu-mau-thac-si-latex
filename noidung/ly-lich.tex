@@ -1,0 +1,60 @@
+% BM 12: Lý lịch khoa học của học viên
+\noindent\begin{minipage}[t]{0.72\linewidth}
+  \quochieu
+  \vspace{30pt}
+  {\centering\fontsize{14}{18}\selectfont\bfseries LÝ LỊCH KHOA HỌC\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.2\linewidth}\vspace{6pt}
+  \ifdefempty{\Anh}{\fbox{\parbox[c][4cm][c]{3cm}{\centering Ảnh\\[4pt] 3 * 4}}}%
+    {\includegraphics[width=3cm,height=4cm]{\Anh}}
+\end{minipage}
+\par\vspace{10pt}
+\muc{I. BẢN THÂN}
+\begin{so}[label=\textbf{\arabic*.}]
+  \item \haitruong{0.6}{Họ và tên}{\HoTen}{Giới tính}{\GioiTinh}
+  \item \haitruong{0.6}{Ngày tháng năm sinh}{\NgaySinh}{Nơi sinh}{\NoiSinh}
+  \item \haitruong{0.5}{Dân tộc}{\DanToc}{Quốc tịch}{\QuocTich}
+  \item \truongdai{Đơn vị công tác hiện tại}{\DonViCongTac}{1}
+  \item \truong{Địa chỉ liên lạc}{\DiaChi}
+  \item \truong{Hộ khẩu thường trú}{\HoKhau}
+  \item {\raggedright Điện thoại cơ quan: \gt{\DTCoQuan}{5.5em} Nhà riêng: \gt{\DTNha}{5.5em} Di động: \gt{\DTDiDong}{6em}\par}
+  \item \truong{E-mail}{\Email}
+\end{so}
+\muc{II. QUÁ TRÌNH HỌC TẬP}
+\begin{so}[label=\textbf{\arabic*.}]
+  \item \textbf{Đại học:}\par
+  Hệ đào tạo: \gt{\DHHe}{6em} Thời gian đào tạo từ tháng \gt{\DHTu}{4.5em} đến tháng \gt{\DHDen}{4.5em}\par
+  \truong{Nơi học}{\DHNoiHoc}
+  \haitruong{0.55}{Ngành học}{\DHNganh}{Xếp loại tốt nghiệp}{\DHXepLoai}
+  \truong{Ngày và nơi bảo vệ đồ án/ khóa luận hay thi tốt nghiệp}{\DHBaoVe}
+  \truong{Người hướng dẫn}{\DHNHD}
+  \item \textbf{Thạc sĩ:}\par
+  Hệ đào tạo: \gt{\ThSHe}{6em} Thời gian đào tạo từ tháng \gt{\ThSTu}{4.5em} đến tháng \gt{\ThSDen}{4.5em}\par
+  \truong{Nơi học (Trường, Tỉnh/Thành phố)}{\ThSNoiHoc}
+  \truong{Ngành}{\ThSNganh}
+  \truongdai{Tên luận văn tốt nghiệp}{\ThSTenLV}{1}
+  \truong{Người hướng dẫn}{\ThSNHD}
+\end{so}
+\clearpage
+\muc{III. QUÁ TRÌNH CÔNG TÁC CHUYÊN MÔN KỂ TỪ KHI TỐT NGHIỆP ĐẠI HỌC}
+\vspace{2pt}
+\noindent\begin{tabularx}{\linewidth}{|C{2.6cm}|J|L{4.8cm}|}\hline
+\centering\textbf{Thời gian} & \centering\arraybackslash\textbf{Nơi công tác} & \centering\arraybackslash\textbf{Công việc đảm nhiệm}\\\hline
+\ifdefempty{\BangCongTac}{\rule{0pt}{5cm} & & \\\hline}{\BangCongTac}
+\end{tabularx}
+\muc{IV. QUÁ TRÌNH NGHIÊN CỨU KHOA HỌC}
+\begin{so}
+\item Các đề tài đã và đang tham gia:\par\vspace{2pt}
+\noindent\begin{tabularx}{\linewidth}{|C{0.9cm}|J|C{2.1cm}|C{2.7cm}|C{2.4cm}|}\hline
+\textbf{TT} & \centering\arraybackslash\textbf{Tên đề tài nghiên cứu} & \textbf{Năm bắt đầu/Năm hoàn thành} & \textbf{Đề tài cấp (NN, Bộ, ngành, trường)} & \textbf{Trách nhiệm tham gia trong đề tài}\\\hline
+\ifdefempty{\BangDeTai}{\rule{0pt}{0.9cm} & & & & \\\hline \rule{0pt}{0.9cm} & & & & \\\hline}{\BangDeTai}
+\end{tabularx}
+\needspace{4cm}\item Các công trình khoa học đã công bố:\par\vspace{2pt}
+\noindent\begin{tabularx}{\linewidth}{|C{0.9cm}|C{2.6cm}|Y|C{2.4cm}|C{1.6cm}|C{1.3cm}|}\hline
+\textbf{Stt} & \textbf{Tên nhóm tác giả} {\normalfont(ghi đầy đủ tên thành viên tham gia)} & \textbf{Tên bài báo} & \textbf{Tên tạp chí/kỷ yếu} & \textbf{Tập, số, trang} & \textbf{Năm công bố}\\\hline
+\ifdefempty{\BangCongBo}{\rule{0pt}{0.7cm} & & & & & \\\hline \rule{0pt}{0.7cm} & & & & & \\\hline \rule{0pt}{0.7cm} & & & & & \\\hline}{\BangCongBo}
+\end{tabularx}
+\end{so}
+Tôi xin cam đoan những lời khai trên là đúng sự thật, nếu có gì sai trái tôi xin chịu trách nhiệm trước pháp luật./.
+\setlength{\kygap}{1.5cm}
+\kyhaicot[{\dongngay[\chamngan{4.5em}]}]{}{\chuky[\HoTen]{Học viên}}

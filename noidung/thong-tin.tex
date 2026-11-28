@@ -1,0 +1,40 @@
+% BM 11 (đề án) / BM 17 (luận văn): Thông tin về đề án/luận văn thạc sĩ
+\quochieu
+\tieude{THÔNG TIN VỀ \LOAI{} THẠC SĨ}
+\vspace{6pt}
+\begin{so}
+  \item \haitruong{0.6}{Họ tên học viên}{\HoTen}{Giới tính}{\GioiTinh}
+  \item \haitruong{0.6}{Ngày tháng năm sinh}{\NgaySinh}{Nơi sinh}{\NoiSinh}
+  \item \haitruong{0.6}{Ngành học}{\Nganh}{Mã số}{\MaNganh}
+  \item \truong{Ngày nhập học}{\NgayNhapHoc}
+  \item Các thay đổi trong quá trình đào tạo: (nếu có)
+\end{so}
+\begin{gach}[leftmargin=1.5em]
+  \item \truongdai{Tên đề tài}{\ThayDoiDeTai}{2}
+  \item \truong{Gia hạn}{\GiaHan}
+  \item \truong{Người hướng dẫn}{\ThayDoiNHD}
+  \item \truong{Thay đổi khác}{\ThayDoiKhac}
+\end{gach}
+\noindent 6.\ Tên đề tài \loai{} (theo Quyết định được giao):\par
+\truongdai{6.1. Tiếng Việt}{\TenDeTai}{1}
+\truongdai{6.2. Tiếng Anh}{\TenDeTaiEN}{1}
+\ifmotnhd
+\truong{7. Người hướng dẫn (họ tên, học hàm, học vị)}{\NHDMot}
+\else
+\truong{7. a. Người hướng dẫn thứ nhất (họ tên, học hàm, học vị)}{\NHDMot}
+\truong{\hspace*{1.3em}b. Người hướng dẫn thứ hai (họ tên, học hàm, học vị)}{\NHDHai}
+\fi
+\noindent 8.\ Tóm tắt các kết quả của \loai{} (nhấn mạnh các kết quả mới nếu có, không quá 1 (một) trang A4 khổ tiêu chuẩn)\par
+\vanban{\TomTatKetQua}{5}
+\noindent 9.\ Khả năng ứng dụng thực tiễn (nếu có)\par
+\vanban{\UngDung}{4}
+\noindent 10.\ Những hướng nghiên cứu tiếp theo (nếu có)\par
+\vanban{\HuongTiepTheo}{4}
+\noindent 11.\ Các công trình đã công bố có liên quan đến \loai{} (nếu có)\par
+\vanban{\CongTrinhLienQuan}{4}
+\vspace{12pt}
+\ifmotnhd
+\noindent\hfill\chuky[\NHDMot]{Người hướng dẫn}\hfill\chuky[\HoTen]{Học viên}\hfill\null\par
+\else
+\noindent\hfill\chuky[\NHDMot]{NHD chính}\hfill\chuky[\NHDHai]{NHD phụ}\hfill\chuky[\HoTen]{Học viên}\hfill\null\par
+\fi

@@ -1,0 +1,37 @@
+% BM 10 (đề án) / BM 16 (luận văn): Phiếu đăng ký bảo vệ
+\quochieu
+\tieude{PHIẾU ĐĂNG KÝ BẢO VỆ \LOAI{} THẠC SĨ}
+\vspace{4pt}
+\ifdean
+\hspace*{1.5em}Kính gửi:
+\begin{gach}[leftmargin=5em]
+  \item Hiệu trưởng Trường Đại học Công Thương TP. Hồ Chí Minh.
+  \item Phòng Quản lý Sau đại học.
+\end{gach}
+\else
+\hspace*{1.5em}Kính gửi: Hiệu trưởng Trường Đại học Công Thương TP. Hồ Chí Minh.\par
+\fi
+\haitruong{0.66}{Tôi tên}{\HoTen}{MSHV}{\MSHV}
+\haitruong{0.62}{Ngày tháng năm sinh}{\NgaySinh}{Nơi sinh}{\NoiSinh}
+\haitruong{0.62}{Là học viên cao học ngành}{\Nganh}{Khóa}{\Khoa}
+Tôi đã đủ điều kiện đăng ký bảo vệ \loai{} thạc sĩ theo qui định:
+\begin{gach}
+  \item Đã hoàn thành tất cả các học phần của CTĐT, tổng số tín chỉ tích lũy: \ifdefempty{\TinChi}{\cham}{\TinChi}
+  \item Đã nộp \loai{} thạc sĩ và được \tapthe{} đồng ý cho bảo vệ.
+  \item Đã hoàn thành các yêu cầu khác theo quy định của Nhà trường.
+  \item Năng lực ngoại ngữ (\textit{nếu có}):
+  \begin{gach}
+    \item Văn bằng: \gt{\VBTen}{6em}\\ Nơi cấp: \gt{\VBNoiCap}{5em}\quad Ngày cấp: \gt{\VBNgayCap}{5em}
+  \end{gach}
+\end{gach}
+Tên đề tài \loai{} theo Quyết định số \gt{\SoQD}{2.5em}/QĐ-DCT ngày \gt{\NgayQD}{2em} tháng \gt{\ThangQD}{2em} năm \gt{\NamQD}{2.5em} của Hiệu trưởng Trường Đại học Công Thương TP. Hồ Chí Minh: \ifdefempty{\TenDeTai}{\cham\dongcham}{\textbf{\TenDeTai}}\par
+\truong{Họ tên Người hướng dẫn\ifmotnhd\else{} thứ nhất\fi{} (ghi rõ học hàm, học vị)}{\NHDMot}
+\truong{Cơ quan công tác}{\CoQuanNHDMot}
+\ifmotnhd\else
+\truong{Họ tên Người hướng dẫn thứ hai (ghi rõ học hàm, học vị)}{\NHDHai}
+\truong{Cơ quan công tác}{\CoQuanNHDHai}
+\fi
+\hspace*{1.5em}Được sự đồng ý của \tapthe, tôi làm đơn này đề nghị Hiệu trưởng Trường Đại học Công Thương TP. Hồ Chí Minh cho phép tôi được bảo vệ \loai{} trước Hội đồng chấm \loai{} thạc sĩ.\par
+\hspace*{1.5em}Trân trọng cảm ơn./.
+\vspace{4pt}
+\kyhaicot[\dongngay]{\chuky[\NHDMot]{\ifmotnhd Người hướng dẫn\else Tập thể \ifdean hướng dẫn\else Người hướng dẫn\fi\fi}}{\chuky[\HoTen]{Học viên}}

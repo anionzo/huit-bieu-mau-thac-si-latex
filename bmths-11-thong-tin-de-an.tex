@@ -1,0 +1,7 @@
+\documentclass[fontsize=13pt, paper=a4]{scrartcl}
+\usepackage{bieumau}
+\InputIfFileExists{thongtin}{}{\input{thongtin.mau}}   % chưa có thongtin.tex thì dùng file mẫu trống
+\begin{document}
+\mabieumau{11}\deantrue
+\input{noidung/thong-tin}
+\end{document}

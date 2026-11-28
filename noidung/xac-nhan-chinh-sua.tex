@@ -1,0 +1,25 @@
+% BM 13 (đề án) / BM 18 (luận văn): Bản xác nhận chỉnh sửa
+\quochieuhaicot
+\tieude{BẢN XÁC NHẬN CHỈNH SỬA \LOAI{} THẠC SĨ}
+\phude{(Theo đề nghị của Hội đồng chấm \loai{} thạc sĩ ngày \ifdefempty{\NgayHoiDong}{\ldots\ldots{} / \ldots\ldots{} /20\ldots\ldots}{\NgayHoiDong})}
+\vspace{6pt}
+\truong{Họ và tên học viên}{\HoTen}
+\haitruong{0.55}{Ngày sinh}{\NgaySinh}{Nơi sinh}{\NoiSinh}
+\truong{Mã học viên}{\MSHV}
+\haitruong{0.55}{Ngành}{\Nganh}{Khóa đào tạo}{\Khoa}
+\ifmotnhd
+\truong{Người hướng dẫn}{\NHDMot}
+\else
+\truong{Người hướng dẫn thứ nhất}{\NHDMot}
+\truong{Người hướng dẫn thứ hai (nếu có)}{\NHDHai}
+\fi
+\truongdai{Tên đề tài \loai}{\TenDeTai}{2}
+\Loai{} đã chỉnh sửa theo góp ý của Hội đồng như sau:\par\vspace{2pt}
+\noindent\begin{tabularx}{\linewidth}{|C{0.9cm}|L{6cm}|X|C{2.3cm}|}\hline
+\textbf{TT} & \centering\textbf{Nội dung góp ý, đề nghị chỉnh sửa}\\\centering{\itshape(Ghi cụ thể nội dung cần chỉnh sửa, mục, trang\ldots)} & \centering\textbf{Nội dung đã chỉnh sửa} & \textbf{Trang chỉnh sửa}\\\hline
+\ifdefempty{\BangChinhSua}{1 & & & \\\hline 2 & & & \\\hline 3 & & & \\\hline 4 & & & \\\hline 5 & & & \\\hline}{\BangChinhSua}
+\end{tabularx}
+\setlength{\kygap}{1.6cm}\vspace{4pt}
+\kyhaicot[\dongngay]{\chuky[\NHDMot]{\ifmotnhd Người hướng dẫn\else Tập thể hướng dẫn\fi}}{\chuky[\HoTen]{Học viên}}
+\vspace{4pt}
+\kyhaicot{\chuky{Chủ tịch Hội đồng}}{\chuky{Thư ký Hội đồng}}

@@ -1,0 +1,33 @@
+% BM 50 (đề án) / BM 51 (luận văn): Bản nhận xét dùng cho Người hướng dẫn
+\quochieuhaicot
+\tieude{BẢN NHẬN XÉT \LOAI{} THẠC SĨ}
+\phude{(Dùng cho Người hướng dẫn \loai)}
+\vspace{4pt}
+\truong{Họ tên học viên\ifdean{} cao học\fi}{\HoTen}
+\truongdai{Tên đề tài \loai}{\TenDeTai}{1}
+\haitruong{0.6}{Chuyên ngành}{\Nganh}{Mã số}{\MaNganh}
+\truong{Họ tên Người hướng dẫn (Họ tên, Học hàm, Học vị)}{\NHDMot}
+\truong{Cơ quan công tác}{\CoQuanNHDMot}
+\vspace{8pt}
+{\centering\bfseries Ý KIẾN NHẬN XÉT\par}
+\ifdean
+\begin{so}[label=\textbf{\arabic*.}]
+  \item \textbf{Tinh thần thái độ học tập, nghiên cứu của học viên}\vanban{\NXThaiDo}{4}
+  \item \textbf{Khả năng nghiên cứu khoa học}\vanban{\NXKhaNang}{4}
+  \item \textbf{Tóm tắt kết quả nghiên cứu đề án}\vanban{\NXKetQua}{6}
+  \item \textbf{Khả năng ứng dụng thực tiễn:} (nếu có)\vanban{\NXUngDung}{4}
+  \item \textbf{Kết luận:} (NHD cần ghi rõ: \textit{“đề án đạt/không đạt yêu cầu của một đề án thạc sĩ, và được phép/không được phép bảo vệ đề án tốt nghiệp.”})\vanban{\NXKetLuan}{3}
+  \item \textbf{Các nhận xét khác} (nếu có)\vanban{\NXKhac}{3}
+\end{so}
+\else
+\begin{so}[label=\textbf{\arabic*.}]
+  \item \textbf{Tinh thần thái độ học tập, nghiên cứu của học viên:}\vanban{\NXThaiDo}{4}
+  \item \textbf{Ý nghĩa khoa học và giá trị của đề tài:}\vanban{\NXYNghia}{4}
+  \item \textbf{Nội dung và các kết quả đạt được:}\vanban{\NXKetQua}{6}
+  \item \textbf{Khả năng ứng dụng thực tiễn:} (nếu có)\vanban{\NXUngDung}{4}
+  \item \textbf{Các nhận xét khác} (nếu có):\vanban{\NXKhac}{3}
+  \item \textbf{Kết luận:} (NHD cần ghi rõ: \textit{“luận văn đạt/không đạt yêu cầu của một luận văn thạc sĩ, và được phép/không được phép bảo vệ luận văn tốt nghiệp.”})\vanban{\NXKetLuan}{3}
+\end{so}
+\fi
+\ngayky
+\noindent\hfill\chuky[\NHDMot]{Người hướng dẫn}\hspace*{1.5cm}\par
